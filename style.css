@@ -156,7 +156,7 @@ input{background:none;border:none;outline:none;color:inherit;font:inherit}
 /* ── Welcome Page ── */
 .welcome-wrap{max-width:780px;margin:0 auto}
 .welcome-hero{display:flex;align-items:center;gap:28px;margin-bottom:40px;padding-bottom:32px;border-bottom:1px solid var(--vsc-border)}
-.avatar{width:96px;height:96px;border-radius:50%;border:3px solid var(--vsc-accent);object-fit:cover;flex-shrink:0}
+.avatar{width:96px;height:96px;border-radius:50%;border:3px solid var(--vsc-accent);object-fit:cover;flex-shrink:0;box-shadow:0 0 0 4px rgba(0,122,204,.2),0 4px 24px rgba(0,0,0,.4)}
 .avatar-placeholder{width:96px;height:96px;border-radius:50%;border:3px solid var(--vsc-accent);background:linear-gradient(135deg,var(--vsc-accent),var(--vsc-type));display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700;color:#fff;flex-shrink:0}
 .welcome-name{font-size:28px;font-weight:700;color:var(--vsc-text);font-family:'Segoe UI',system-ui,sans-serif;margin-bottom:4px}
 .welcome-title{color:var(--vsc-accent);font-size:14px;margin-bottom:6px}

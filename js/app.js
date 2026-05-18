@@ -25,7 +25,7 @@ const Pages = (() => {
     inject(`
     <div class="welcome-wrap">
       <div class="welcome-hero">
-        <div class="avatar-placeholder">TG</div>
+        <img src="public/pfp.jpg" alt="Trishit Guin" class="avatar"/>
         <div>
           <div class="welcome-name">Trishit Guin</div>
           <div class="welcome-title">Full-Stack Developer &amp; B.E. IT Student @ PICT</div>
